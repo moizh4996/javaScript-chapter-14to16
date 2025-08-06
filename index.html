@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARRAYS</title>
+</head>
+<body>
+    <script src="chapter-14or15.js"></script>
+
+
+  <h2> Qualifications:</h2>
+  <ol id="qualList"></ol>
+
+  <script>
+    var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M.PHIL", "PHD"];
+    
+    var list = document.getElementById("qualList");
+
+    for (var i = 0; i < qualifications.length; i++) {
+      var li = document.createElement("li");
+      li.textContent = qualifications[i];
+      list.appendChild(li);
+    }
+  </script>
+
+</body>
+</html>
